@@ -18,6 +18,6 @@ A simple console-based Library Management System built in Kotlin for my IoT Lab 
 
 ## How to Run
 
-Open the project in IntelliJ IDEA, run Main.kt, and enter the input in the Run window.
+Open the project in IntelliJ IDEA, run `Main.kt`, and enter the input in the Run window.
 
-The complete Kotlin implementation is in Main.kt.
+The complete Kotlin implementation is in `Main.kt`.
